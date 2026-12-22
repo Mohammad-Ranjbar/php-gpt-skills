@@ -1,0 +1,4 @@
+interface:
+  display_name: "PHP Engineering"
+  short_description: "Review PHP code quality and testing"
+  default_prompt: "Use $php-engineering to review PHP code quality and relevant tests. Report findings and wait for my explicit approval before editing."
