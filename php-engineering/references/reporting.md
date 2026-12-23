@@ -32,4 +32,6 @@ For each version-sensitive finding state the first affected version, impacted su
 
 For each check include tool, command or manual method, scope, result and limitations. For a full quality review include each detected formatter and analyzer even when unavailable. Distinguish passed, failed with findings, blocked (including crashes) and skipped with reason. Identify mock coverage and missing target runtimes. Do not sum overlapping tool counts.
 
+For Testing, include the runner and configuration, suite or filter, matched and executed counts when known, skips, failures, errors and relevant diagnostics. Flag zero matches and incomplete runs. For each material gap, connect the behavior to the existing test or searched scope, missing observation and smallest proposed case. Label measured coverage with its metric and source scope. Keep manual assessments and proposed tests separate from run results.
+
 End the initial report without editing. When fixes are proposed, invite explicit approval by ID, category or clearly defined scope. Keep follow-up changes within that approval.

@@ -1,6 +1,6 @@
 ---
 name: php-engineering
-description: Review PHP projects and changes for code quality or testing. Use for PHP code review, version compatibility, migration readiness, deprecations, modernization, formatting, static analysis, unused code, performance, test quality, coverage gaps or safe PHPUnit and Pest runs. Report first and edit only after explicit follow-up approval.
+description: Review PHP projects and changes for code quality or testing. Use for PHP code review, version compatibility, migration readiness, deprecations, modernization, formatting, static analysis, unused code, performance, test quality, flaky tests, coverage gaps, regression scenarios or safe PHPUnit and Pest runs. Report first and edit only after explicit follow-up approval.
 ---
 
 # PHP Engineering
@@ -10,7 +10,7 @@ description: Review PHP projects and changes for code quality or testing. Use fo
 Use one or both guides according to the request. A follow-up approval inherits the original report and scope.
 
 - [Code Quality](references/code-quality/index.md) for general PHP code reviews and focused checks of production code, standards, compatibility, framework behavior, maintainability, dependencies or failure handling. Include relevant test verification.
-- [Testing](references/testing/index.md) for test reviews, missing scenarios and running existing tests. For testing alone, inspect production code only to understand expected behavior. Skip unrelated formatting and static analysis.
+- [Testing](references/testing/index.md) for test reviews, scenario gaps, coverage reports, flaky test diagnosis and running existing tests. For testing alone, inspect production code only to understand expected behavior. Skip unrelated formatting and static analysis.
 - For combined requests, share environment discovery, run overlapping checks once and merge evidence into a single report. If no goal can be inferred, ask which area to review.
 
 ## Approval boundary

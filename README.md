@@ -22,7 +22,7 @@ Use [`$php-engineering`](php-engineering/SKILL.md) in Codex to review PHP code, 
 
 | 🔍 Code quality | 🧩 Laravel behavior | 🧪 Tests |
 | --- | --- | --- |
-| PHP compatibility, regressions, and potentially unused code | Eloquent queries, authorization, validation, transactions, and queued jobs | Missing scenarios and relevant PHPUnit or Pest checks |
+| PHP compatibility, regressions, and potentially unused code | Eloquent queries, authorization, validation, transactions, and queued jobs | Missing scenarios, weak assertions, flaky tests, coverage reports and safe PHPUnit or Pest runs |
 
 ### Your workflow
 
@@ -77,6 +77,14 @@ Review the order tests for missing scenarios. Run the relevant PHPUnit or Pest
 tests if safe. List what ran, what failed, and what could not be verified.
 ```
 
+**Investigate an intermittent failure**
+
+```text
+$php-engineering
+Review why OrderTest sometimes fails in parallel CI. Compare worker resources
+and fixture setup. Separate reproduced failures from possible causes.
+```
+
 ### 3. Approve specific fixes
 
 The report identifies code findings with IDs such as `CQ-001` and test findings with IDs such as `TEST-001`. Use the actual IDs from your report in a follow-up message.
@@ -100,7 +108,7 @@ rerun the relevant checks, and summarize the changes.
 
 | 🔍 کیفیت کد | 🧩 رفتار Laravel | 🧪 تست‌ها |
 | --- | --- | --- |
-| سازگاری PHP، مشکلات ناشی از تغییرات و کدهای احتمالاً بلااستفاده | کوئری‌های Eloquent، سطح دسترسی، اعتبارسنجی، تراکنش‌ها و Jobهای صف | سناریوهای پوشش‌داده‌نشده و تست‌های مرتبط PHPUnit یا Pest |
+| سازگاری PHP، مشکلات ناشی از تغییرات و کدهای احتمالاً بلااستفاده | کوئری‌های Eloquent، سطح دسترسی، اعتبارسنجی، تراکنش‌ها و Jobهای صف | سناریوهای جاافتاده، assertionهای ضعیف، تست‌های ناپایدار، گزارش پوشش و اجرای امن PHPUnit یا Pest |
 
 ### مسیر کار
 
@@ -155,6 +163,15 @@ $php-engineering
 سناریوهای پوشش‌داده‌نشده در تست‌های سفارش را پیدا کن.
 اگر اجرای امن تست‌ها ممکن است، تست‌های مرتبط PHPUnit یا Pest را اجرا کن.
 مشخص کن چه تست‌هایی اجرا شدند، کدام‌ها شکست خوردند و چه مواردی قابل تأیید نبودند.
+```
+
+**بررسی تست ناپایدار**
+
+```text
+$php-engineering
+بررسی کن چرا OrderTest گاهی در اجرای موازی CI شکست می‌خورد.
+منابع مشترک workerها و آماده‌سازی داده‌ها را بررسی کن.
+خطاهای بازتولیدشده را از علت‌های احتمالی جدا کن.
 ```
 
 ### ۳. تأیید اصلاحات

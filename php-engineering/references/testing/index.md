@@ -1,13 +1,9 @@
 # Testing
 
-For a standalone test review, map requested behavior to existing tests and identify missing cases. For Code Quality verification, focus on affected behavior and shared contracts. For a request to run specific tests, respect the requested selection.
+Choose the scope first. For a test review, trace the requested behaviors through existing tests and run relevant safe checks. For Code Quality verification, start with changed behavior and affected callers. For a run-only request, keep the exact selection and report execution evidence. Skip a broader audit unless requested.
 
-Discover the installed runner, actual PHP runtime, Composer scripts, CI command, test suites and configuration. Distinguish documented coverage gaps from measured coverage. Record filters, executed counts, skips and failures when available. Separate test failures from environment or bootstrap errors. Report results using the [shared format](../reporting.md) under the parent skill's approval rules.
-
-**Tests.** Run affected tests with the existing PHPUnit, Pest, or project runner when the test environment is available and safe. Expand to the suite when the change crosses shared contracts or the request covers the whole project. After authorized fixes, rerun affected checks and verify that the diff stays within scope.
-
-Inspect runner hooks, application bootstrap, database reset behavior, network calls and cache locations before execution. Use disposable data and isolated services. If isolation cannot be established, document the missing coverage and review tests manually.
-
-Check assertions against observable outcomes, including persisted changes and side effects. Identify empty or weak assertions, over-mocking, order dependence, shared state, clock dependence and flaky cases. Cover relevant boundaries, nulls, denied requests, failures, retries and concurrent operations.
-
-In the report, describe the smallest test that distinguishes the defect from correct behavior. Only after approval covering test changes, add regression tests for a fix or characterization tests for a refactor. For fixes seek a failing case before and a passing case after. For refactors verify equivalent outcomes on both versions. Distinguish proposed tests, executed tests, mocks and live integrations.
+1. Before any execution, apply the relevant framework checks in step 3 and verify [runner selection and isolation](execution.md). Consult [PHPUnit](phpunit.md), [Pest](pest.md) or the project's own runner instructions as applicable. Continue manual review if execution is blocked.
+2. In a review, map [scenarios and test levels](scenarios.md), evaluate [assertions, fixtures and doubles](test-quality.md) and check [repeatability](reliability.md). Follow [database and service boundaries](integration.md) where applicable.
+3. Apply [Laravel](frameworks/laravel.md) or [Symfony](frameworks/symfony.md) checks only to relevant components.
+4. Interpret [coverage and CI evidence](coverage.md) within the measured scope. Use [regression and characterization cases](regression.md) to describe the smallest useful verification for each finding.
+5. Use the [shared report](../reporting.md). Stop after reporting. Only explicit follow-up approval covering test edits permits adding or changing tests.
