@@ -1,12 +1,32 @@
-# PHP Engineering for Codex
+<div align="center">
 
-[English](#english) · [فارسی](#فارسی)
+# 🐘 PHP Engineering for Codex
+
+**A practical review companion for PHP and Laravel.**
+
+Find risks, understand the evidence, and decide what gets fixed.
+
+[Get started](#1-install-once) · [Example prompts](#2-run-a-review) · [فارسی](#فارسی)
+
+</div>
+
+---
 
 ## English
 
 Use [`$php-engineering`](php-engineering/SKILL.md) in Codex to review PHP code, check version compatibility, and evaluate tests. In Laravel projects, it can trace Eloquent queries, authorization, validation, transactions, and queued jobs.
 
 **The first review ends with a report.** The skill waits for your explicit approval in a follow-up message before editing files.
+
+### What can it help you review?
+
+| 🔍 Code quality | 🧩 Laravel behavior | 🧪 Tests |
+| --- | --- | --- |
+| PHP compatibility, regressions, and potentially unused code | Eloquent queries, authorization, validation, transactions, and queued jobs | Missing scenarios and relevant PHPUnit or Pest checks |
+
+### Your workflow
+
+**① Install** → **② Ask for a review** → **③ Review the report** → **④ Approve specific fixes**
 
 ### 1. Install once
 
@@ -75,6 +95,16 @@ rerun the relevant checks, and summarize the changes.
 با اسکیل [`$php-engineering`](php-engineering/SKILL.md) در Codex می‌توانی کیفیت کد PHP، سازگاری با نسخه‌های PHP و تست‌ها را بررسی کنی. در پروژه‌های Laravel می‌توانی بررسی را به مواردی مثل کوئری‌های Eloquent، سطح دسترسی، اعتبارسنجی، تراکنش‌ها و Jobهای صف محدود کنی.
 
 **بررسی اولیه با ارائهٔ گزارش تمام می‌شود.** اسکیل برای تغییر فایل‌ها منتظر تأیید صریح تو در پیام بعدی می‌ماند.
+
+### چه چیزهایی را می‌توانی بررسی کنی؟
+
+| 🔍 کیفیت کد | 🧩 رفتار Laravel | 🧪 تست‌ها |
+| --- | --- | --- |
+| سازگاری PHP، مشکلات ناشی از تغییرات و کدهای احتمالاً بلااستفاده | کوئری‌های Eloquent، سطح دسترسی، اعتبارسنجی، تراکنش‌ها و Jobهای صف | سناریوهای پوشش‌داده‌نشده و تست‌های مرتبط PHPUnit یا Pest |
+
+### مسیر کار
+
+**① نصب** ← **② درخواست بررسی** ← **③ مطالعهٔ گزارش** ← **④ تأیید اصلاحات مشخص**
 
 ### ۱. نصب
 
